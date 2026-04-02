@@ -1,0 +1,5 @@
+python -m venv genAi_env
+genAi_env\scripts\activate
+pip install -r requirement.txt
+uvicorn main:app --reload
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0
